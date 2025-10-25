@@ -1,0 +1,5 @@
+{
+  "name": "University Grading & Transcript System",
+  "description": "A modern system for viewing and managing university student transcripts. This application provides a clean interface to browse students, view detailed academic records, and generate performance reports.",
+  "requestFramePermissions": []
+}
